@@ -1,0 +1,32 @@
+{
+  "name": "system-prompt-length",
+  "version": "0.1.0",
+  "description": "Pi extension that reports the size of the system prompt, tool definitions, and context files via /system-prompt-length.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ryan Woodward",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "system-prompt",
+    "context",
+    "token-length"
+  ],
+  "files": [
+    "src"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RyanWoodward132/system-prompt-length.git"
+  },
+  "homepage": "https://github.com/RyanWoodward132/system-prompt-length#readme"
+}
