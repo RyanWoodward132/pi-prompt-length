@@ -14,7 +14,8 @@
     "token-length"
   ],
   "files": [
-    "src"
+    "src",
+    "CHANGELOG.md"
   ],
   "pi": {
     "extensions": [
