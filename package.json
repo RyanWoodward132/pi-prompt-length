@@ -1,5 +1,5 @@
 {
-  "name": "system-prompt-length",
+  "name": "pi-prompt-length",
   "version": "0.1.0",
   "description": "Pi extension that reports the size of the system prompt, tool definitions, and context files via /system-prompt-length.",
   "type": "module",
@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RyanWoodward132/system-prompt-length.git"
+    "url": "git+https://github.com/RyanWoodward132/pi-prompt-length.git"
   },
-  "homepage": "https://github.com/RyanWoodward132/system-prompt-length#readme"
+  "homepage": "https://github.com/RyanWoodward132/pi-prompt-length#readme"
 }

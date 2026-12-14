@@ -1,11 +1,11 @@
 /**
- * system-prompt-length
+ * pi-prompt-length
  *
  * Reports the size of the fixed context fed to the model: system prompt,
  * tool definitions, and context files. Measured live, so it works at any
  * point in a session regardless of when the extension was loaded.
  *
- * Usage: /system-prompt-length
+ * Usage: /pi-prompt-length
  */
 
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
@@ -21,7 +21,7 @@ function sizeOf(value: unknown): number {
 }
 
 export default function (pi: ExtensionAPI) {
-  pi.registerCommand("system-prompt-length", {
+  pi.registerCommand("pi-prompt-length", {
     description: "Show the size of the system prompt, tools, and context files",
     handler: async (_args, ctx) => {
       const promptChars = ctx.getSystemPrompt().length;

@@ -1,8 +1,8 @@
-# system-prompt-length
+# pi-prompt-length
 
 A [Pi](https://pi.dev) extension that reports how much fixed context you are feeding the model in the current session.
 
-Running `/system-prompt-length` prints:
+Running `/pi-prompt-length` prints:
 
 ```
 System prompt: 10,322 chars (~2,581 tokens)
@@ -23,14 +23,14 @@ The measurement is taken live at the moment you run the command, so it works at 
 ## Install
 
 ```sh
-pi install npm:system-prompt-length
+pi install npm:pi-prompt-length
 ```
 
 Then reload the session or restart Pi.
 
 ## Usage
 
-Type `/system-prompt-length`. The result appears as a notification.
+Type `/pi-prompt-length`. The result appears as a notification.
 
 ## Notes
 
